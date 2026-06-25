@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Favoritos - CineBusca</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🎬 CineBusca UFRB</h1>
+            <nav>
+                <a href="index.html">Buscar Filmes</a>
+                <a href="favoritos.html" class="active">Meus Favoritos ❤️</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2>Seus Filmes e Séries Favoritos</h2>
+        <section id="gridFavoritos" class="grid-filmes">
+            <!-- JavaScript vai injetar os favoritos aqui -->
+        </section>
+    </main>
+
+    <div id="modalDetalhes" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal">&times;</span>
+            <div id="conteudoModal"></div>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

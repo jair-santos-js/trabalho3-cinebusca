@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favoritos - Catálogo de Filmes</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="favorites">
+  <header class="topbar">
+    <div class="brand">
+      <a href="index.html"><h1>Favoritos</h1></a>
+      <p>Seus filmes e séries salvos para assistir depois.</p>
+    </div>
+    <div class="header-actions">
+      <button id="theme-toggle" class="button button-ghost" type="button">Modo Escuro</button>
+      <a class="button button-secondary" href="index.html">Voltar</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="panel card favorites-panel">
+      <div class="results-header">
+        <h2>Meus Favoritos</h2>
+        <span id="favorites-count" class="result-count"></span>
+      </div>
+      <div id="favorites-grid" class="result-grid"></div>
+      <div id="favorites-empty" class="status-message">Ainda não há favoritos. Adicione um filme na página de busca.</div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Fechar">×</button>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
